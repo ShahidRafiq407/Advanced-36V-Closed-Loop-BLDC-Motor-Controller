@@ -20,6 +20,16 @@ flowchart TD
 - The controller reads three Hall signals and maps them to six-step commutation.
 - The bench build combines PWM motor control, gate drivers, and discrete power MOSFETs.
 
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| ESP32 Dev Module | Reads rotor position and generates commutation commands | Six-step firmware with PWM |
+| Hall-sensor BLDC motor | Provides three rotor-position signals | Three-phase 36 V design |
+| IR2110 gate drivers | Interface the controller logic with the power stage | Parts visible on the bench prototype and documented in the project notes |
+| IRFB4115 MOSFETs | Switch the three-phase motor stage | Design part number from the project notes |
+| Throttle input | Provides the speed command | Analog input in the firmware |
+
 ## Pin assignments
 
 | Board | Signal | Pin | Notes |
@@ -44,5 +54,16 @@ flowchart TD
 
 ## Source files
 
+- [source/firmware/bench/platformio.ini](../source/firmware/bench/platformio.ini)
+- [source/firmware/bench/src/main.cpp](../source/firmware/bench/src/main.cpp)
 - [source/platformio.ini](../source/platformio.ini)
 - [source/src/main.cpp](../source/src/main.cpp)
+
+## Release notes
+
+- The public bench build retains Hall-state decoding and reports the phase states and PWM decisions over serial. The six motor stage GPIOs remain inputs.
+
+## Project images
+
+![Original ESP32 and three-phase driver bench board.](../assets/images/assembled-drive-board.webp)
+*Original ESP32 and three-phase driver bench board.*
