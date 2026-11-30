@@ -334,3 +334,5 @@ The ESP32 uses a 20kHz silent PWM frequency.
 If the motor does not spin correctly, modify the following variables in the `loop()` section of `main.cpp`:
 - `int dir = 1;` (Change to `-1` if the motor direction mapping is reversed)
 - `int offset = 0;` (Iterate from `0` to `5` to find the correct commutation alignment)
+
+[Project overview, pin assignments and setup notes](docs/project-overview.md)
