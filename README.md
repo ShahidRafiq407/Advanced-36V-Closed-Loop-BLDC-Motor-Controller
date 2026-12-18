@@ -2,7 +2,7 @@
 
 This project is a high-power, closed-loop 3-phase BLDC motor controller using an ESP32, IR2110 gate drivers, and IRFB4115 MOSFETs. It features Hall sensor feedback for precise commutation, separated power/logic grounds for noise immunity, and a robust bootstrap topology.
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Advanced 36V Closed-Loop BLDC Motor Controller guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/36-v-hall-sensor-bldc-motor-controller/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Advanced 36V Closed-Loop BLDC Motor Controller guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/bldc-motor-controller/).
 
 ![Circuit Overview](bldc%20circuit.jpg)
 
